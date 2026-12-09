@@ -22,6 +22,8 @@
       --shadow:0 16px 44px rgba(31,91,135,.12);
       --radius:24px;
       --max:1180px;
+      --font-body:1rem;
+      --font-card-title:1.125rem;
     }
 
     *{box-sizing:border-box}
@@ -34,6 +36,7 @@
         radial-gradient(circle at 6% 35%, rgba(14,139,225,.08), transparent 18%),
         var(--bg);
       color:var(--text);
+      font-size:var(--font-body);
       line-height:1.6;
     }
     a{color:inherit;text-decoration:none}
@@ -199,7 +202,7 @@
       line-height:1;
       margin:6px 0 0;
     }
-    .section-desc{max-width:480px;color:var(--muted);font-size:14px}
+    .section-desc{max-width:480px;color:var(--muted)}
 
     .overview{
       display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
@@ -259,7 +262,7 @@
       min-width:0;
     }
     .game-time{font-size:25px;font-weight:1000;font-variant-numeric:tabular-nums}
-    .game-match{font-size:18px;font-weight:900;white-space:nowrap;flex:0 1 auto}
+    .game-match{font-size:var(--font-body);font-weight:900;white-space:nowrap;flex:0 1 auto}
     .game .game-meta{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 auto;min-width:0}
     .field{
       border:1px solid rgba(14,139,225,.34);
@@ -297,8 +300,8 @@
       transition:.2s ease;
     }
     .link-card:hover{transform:translateY(-3px);border-color:rgba(14,139,225,.48)}
-    .link-card strong{display:block;margin-bottom:4px;font-size:17px;line-height:1.35}
-    .link-card span{display:block;color:var(--muted);font-size:13px;line-height:1.45}
+    .link-card strong{display:block;margin-bottom:4px}
+    .link-card span{display:block;color:var(--muted)}
     .disabled{opacity:.58;cursor:not-allowed}
     .disabled:hover{transform:none;border-color:var(--line)}
 
@@ -308,7 +311,7 @@
       border-radius:24px;
       padding:20px;
     }
-    .stay h3{margin:0 0 4px;font-size:24px;color:var(--accent)}
+    .stay h3{margin:0 0 4px;color:var(--accent)}
     .stay p{color:#19344b;margin:0 0 18px;font-weight:700}
     .stay .stay-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
     .stay .stay-links a{
@@ -340,14 +343,16 @@
     }
     .note-card h3{
       margin:0 0 8px;
-      font-size:19px;
+    }
+    .stay h3,.note-card h3,.link-card strong,.briefing-item h3{
+      font-size:var(--font-card-title);
+      font-weight:800;
       line-height:1.35;
     }
     .note-card p,
     .note-card ul{
       margin:0;
       color:var(--muted);
-      font-size:14px;
     }
     .note-card ul{padding-left:20px}
     .note-card li{margin-bottom:4px}
@@ -384,11 +389,6 @@
       letter-spacing:-.04em;
       color:var(--accent);
     }
-    .briefing-title{
-      font-size:22px;
-      font-weight:1000;
-      margin-top:8px;
-    }
     .briefing-tag{
       flex:0 0 auto;
       border:1px solid rgba(14,139,225,.42);
@@ -412,15 +412,12 @@
       border-radius:18px;
       padding:14px;
     }
-    .briefing-item strong{
-      display:block;
-      font-size:16px;
-      margin-bottom:6px;
+    .briefing-item h3{
+      margin:0 0 6px;
     }
     .briefing-item p{
       margin:0;
       color:var(--muted);
-      font-size:14px;
     }
     .briefing-important{
       grid-column:1 / -1;
@@ -503,7 +500,6 @@
       .info-card{padding:16px}
       .game{padding:16px 14px;gap:8px;grid-template-columns:60px minmax(0,1fr) auto}
       .game-time{font-size:20px}
-      .game-match{font-size:15px}
       .game .game-meta{font-size:12px}
       .field{padding:6px 9px;font-size:11px}
       .mini-game{grid-template-columns:58px minmax(0,1fr) auto;gap:8px}
@@ -525,21 +521,20 @@
     .day-badge{background:var(--accent);color:#fff;padding:8px 12px;border-radius:999px;font-weight:900;box-shadow:0 6px 16px rgba(14,139,225,.16)}
     .day-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:7px 10px;background:rgba(14,139,225,.08);border:1px solid rgba(14,139,225,.16);border-radius:999px}
     .day-title{font-weight:900;font-size:14px;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
-    .day-sub{color:var(--text);font-size:15px;font-weight:800;margin-top:0}
+    .day-sub{color:var(--text);font-weight:800;margin-top:0}
     .day-body{padding-top:12px}
     .timeline{display:flex;flex-direction:column;gap:8px;margin-top:14px;padding-top:10px;border-top:1px solid rgba(31,91,135,.08)}
     .event{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid rgba(31,91,135,.06)}
     .event:last-child{border-bottom:0;padding-bottom:0}
-    .event-time{width:108px;flex:0 0 108px;font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums;background:rgba(14,139,225,.1);padding:5px 8px;border-radius:999px;text-align:center;font-size:14px;line-height:1.3}
-    .event-content{flex:1;color:var(--text);font-size:15px;line-height:1.65;min-width:0}
+    .event-time{flex:0 0 7.5rem;font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums;background:rgba(14,139,225,.1);padding:5px 8px;border-radius:999px;text-align:center;line-height:1.3;white-space:nowrap}
+    .event-content{flex:1;color:var(--text);min-width:0}
     @media (max-width:560px){
       .event{gap:8px}
-      .event-time{width:72px}
     }
     .checkin-link{color:rgba(220,38,38,.9);margin-left:10px;font-weight:800}
     .checkin-link:hover{color:rgba(220,38,38,1)}
   
-.event-time{width:120px;flex:0 0 120px}.game-match{white-space:normal}.briefing-tag{white-space:normal}@media(max-width:560px){.event-time{width:100px;flex:0 0 100px;font-size:12px}.game > div:nth-child(2){display:block}.briefing-top{flex-wrap:wrap}}
+.game-match{white-space:normal}.briefing-tag{white-space:normal}@media(max-width:560px){.game > div:nth-child(2){display:block}.briefing-top{flex-wrap:wrap}}
 
 @media(min-width:861px){.stay-grid{grid-template-columns:repeat(2,1fr)} #links .links-grid{grid-template-columns:repeat(2,1fr)}}
 
@@ -552,14 +547,14 @@
     /* Bright tournament palette: readable text on light surfaces */
     :root{--accent-dark:#075b9e;--shadow:0 12px 34px rgba(25,100,155,.09)}
     h1{color:#0869b7} h2{color:#12598e}
-    .hero-title-small,.info-card .value,.briefing-title,.day-sub{color:#19344b}
+    .hero-title-small,.info-card .value,.day-sub{color:#19344b}
     .date-big,.time-box strong,.game-time,.mini-time,.event-time{color:#075b9e}
     .event-time,.field,.day-meta{background:#e8f5ff;border-color:#c9e6fa}
     .game-match,.event-content,.mini-match,.note-card p,.note-card ul{color:#263e50}
-    .note-card h3,.briefing-item strong,.link-card strong{color:#12598e}
+    .note-card h3,.briefing-item h3,.link-card strong{color:#12598e}
     .note-card{border-top:3px solid #8dcdf5}
     .briefing-important{background:#fff8e9;border-color:#efd39b}
-    .briefing-important strong{color:#85500b}
+    .briefing-important h3{color:#85500b}
     .btn-ghost{background:#fff;color:#075b9e}
     .day-badge,.btn-primary,.tab-btn.active,.notice-btn.active{background:#0870bd;color:#fff}
     .countdown-card{background:linear-gradient(145deg,#e4f5ff,#fff 85%)}
@@ -588,13 +583,12 @@ h2{font-size:clamp(28px,4vw,44px)}
 .day-body{padding-top:6px}
 .timeline{gap:4px;margin-top:8px;padding-top:6px}
 .event{padding:4px 0}
-.event-content{line-height:1.5}
 .game{padding:12px 14px;gap:10px}
 .link-card{min-height:60px;padding:10px 12px}
 .stay p{margin-bottom:10px}
 footer{padding:18px 0 24px}
 @media(max-width:860px){.hero{padding:110px 0 20px}.hero-grid{gap:14px}}
-@media(max-width:560px){.hero{padding:104px 0 16px}.event-logo{width:72px;height:72px;margin-bottom:8px}h1{font-size:clamp(44px,14vw,64px)}section{padding:18px 0}.countdown-card{padding:14px}.info-card,.stay,.note-card,.briefing-item{padding:12px}.briefing{padding:10px}.day-card{padding:10px}.game{padding:10px;gap:8px}.event-content{font-size:14px}.section-head{margin-bottom:10px}}
+@media(max-width:560px){.hero{padding:104px 0 16px}.event-logo{width:72px;height:72px;margin-bottom:8px}h1{font-size:clamp(44px,14vw,64px)}section{padding:18px 0}.countdown-card{padding:14px}.info-card,.stay,.note-card,.briefing-item{padding:12px}.briefing{padding:10px}.day-card{padding:10px}.game{padding:10px;gap:8px}.section-head{margin-bottom:10px}}
 
 </style>
 </head>
@@ -659,14 +653,25 @@ footer{padding:18px 0 24px}
 </div>
 </div>
 </section>
-<section id="notice"><div class="wrap"><div class="section-head"><div><div class="kicker">SCHEDULE</div><h2>預計行程</h2></div></div><div class="briefing"><div class="day-card"><div class="day-head"><div class="day-badge">12/19（六）</div><div class="day-meta"><div class="day-title">地點</div><div class="day-sub">垂楊國小／夏禾國際行館</div></div></div><div class="timeline"><div class="event"><div class="event-time">14:00–17:00</div><div class="event-content">練球（垂楊國小）</div></div><div class="event"><div class="event-time">17:00–20:00</div><div class="event-content">回飯店，由教練統一帶隊管理</div></div><div class="event"><div class="event-time">18:00</div><div class="event-content">晚餐</div></div><div class="event"><div class="event-time">20:00</div><div class="event-content">球員集合、賽前會議</div></div></div></div><div class="day-card"><div class="day-head"><div class="day-badge">12/20（日）</div><div class="day-meta"><div class="day-title">地點</div><div class="day-sub">嘉義大學新民校區 B 場</div></div></div><div class="timeline"><div class="event"><div class="event-time">09:30</div><div class="event-content">球場集合</div></div><div class="event"><div class="event-time">09:40–10:40</div><div class="event-content">熱身/訓練</div></div><div class="event"><div class="event-time">10:40–12:00</div><div class="event-content">中大紅襪 vs 野球虎</div></div><div class="event"><div class="event-time">12:00–13:20</div><div class="event-content">午餐/休息/熱身</div></div><div class="event"><div class="event-time">13:20–14:40</div><div class="event-content">野球虎 vs 日僑雷公</div></div><div class="event"><div class="event-time">14:40~</div><div class="event-content">賽後檢討</div></div><div class="event"><div class="event-time">解散後</div><div class="event-content">建議前往 KANO 園區拍照、滑草、溜滑梯</div></div></div></div></div></div></section>
-<section id="briefing"><div class="wrap"><div class="section-head"><div><div class="kicker">PRE-GAME BRIEFING</div><h2>賽前集合提醒</h2></div></div><div class="briefing"><div class="briefing-top" style="border-bottom:0;padding-bottom:0"><div><div class="briefing-time">12/19 20:00</div><div class="briefing-title">球員集合、賽前會議(請著黑色練習衣)</div></div><div class="briefing-tag">夏禾國際行館</div></div></div></div></section>
-<section id="schedule"><div class="wrap"><div class="section-head"><div><div class="kicker">GAME SCHEDULE</div><h2>比賽賽程</h2></div><div class="section-desc">12/20（日）｜U10</div></div><div class="schedule-shell"><div class="games"><div class="game"><div class="game-time">10:40</div><div><div class="game-match">中大紅襪 <span class="accent">vs</span> 野球虎</div><div class="game-meta">第一場</div></div><div class="field">新民 B</div></div><div class="game"><div class="game-time">13:20</div><div><div class="game-match">野球虎 <span class="accent">vs</span> 日僑雷公</div><div class="game-meta">第二場</div></div><div class="field">新民 B</div></div></div></div></div></section>
-<section id="stay"><div class="wrap"><div class="section-head"><div><div class="kicker">STAY &amp; VENUE</div><h2>住宿與場地</h2></div></div><div class="stay-grid"><article class="stay"><h3>夏禾國際行館</h3><p>嘉義市西區大華路 50 號</p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%8F%E7%A6%BE%E5%9C%8B%E9%9A%9B%E8%A1%8C%E9%A4%A8%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%A4%A7%E8%8F%AF%E8%B7%AF%2050%20%E8%99%9F" rel="noopener" target="_blank">📍 開啟地圖</a></article><article class="stay"><h3>練球地點</h3><p>垂楊國小</p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%98%89%E7%BE%A9%E5%B8%82%E5%9E%82%E6%A5%8A%E5%9C%8B%E5%B0%8F" rel="noopener" target="_blank">📍 開啟地圖</a></article><article class="stay"><h3>比賽地點</h3><p>嘉義大學新民校區 B 場</p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8%E6%96%B0%E6%B0%91%E6%A0%A1%E5%8D%80%20B%20%E5%A0%B4" rel="noopener" target="_blank">📍 開啟地圖</a></article><article class="stay"><h3>車程時間</h3><p>飯店至比賽球場約 10 分鐘</p><a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%A4%8F%E7%A6%BE%E5%9C%8B%E9%9A%9B%E8%A1%8C%E9%A4%A8%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%A4%A7%E8%8F%AF%E8%B7%AF%2050%20%E8%99%9F&amp;destination=%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8%E6%96%B0%E6%B0%91%E6%A0%A1%E5%8D%80%20B%20%E5%A0%B4&amp;travelmode=driving" rel="noopener" target="_blank">🚗 路線導航</a></article></div></div></section>
+<section id="notice"><div class="wrap"><div class="section-head"><div><div class="kicker">SCHEDULE</div><h2>預計行程</h2></div></div><div class="briefing"><div class="day-card"><div class="day-head"><div class="day-badge">12/19（六）</div><div class="day-meta"><div class="day-title">地點</div><div class="day-sub">垂楊國小／夏禾國際行館</div></div></div><div class="timeline"><div class="event"><div class="event-time">14:00–17:00</div><div class="event-content">練球（垂楊國小）</div></div><div class="event"><div class="event-time">17:00–20:00</div><div class="event-content">回飯店，由教練統一帶隊管理</div></div><div class="event"><div class="event-time">18:00</div><div class="event-content">晚餐</div></div><div class="event"><div class="event-time">20:00</div><div class="event-content">球員集合、賽前會議</div></div></div></div><div class="day-card"><div class="day-head"><div class="day-badge">12/20（日）</div><div class="day-meta"><div class="day-title">地點</div><div class="day-sub">嘉義大學新民校區 B 場</div></div></div><div class="timeline"><div class="event"><div class="event-time">09:30</div><div class="event-content">球場集合</div></div><div class="event"><div class="event-time">09:40–10:40</div><div class="event-content">熱身/訓練</div></div><div class="event"><div class="event-time">10:40–12:00</div><div class="event-content">中大紅襪 vs 野球虎</div></div><div class="event"><div class="event-time">12:00–13:20</div><div class="event-content">午餐/休息/熱身</div></div><div class="event"><div class="event-time">13:20–14:40</div><div class="event-content">野球虎 vs 日僑雷公</div></div><div class="event"><div class="event-time">14:40~</div><div class="event-content">賽後檢討</div></div><div class="event"><div class="event-time">解散後</div><div class="event-content">建議可以前往 KANO 園區拍照、滑草、溜滑梯，車程約15分鐘</div></div></div></div></div></div></section>
+<section id="briefing">
+<div class="wrap">
+<div class="section-head"><div><div class="kicker">PRE-GAME BRIEFING</div><h2>賽前集合提醒</h2></div></div>
+<div class="briefing">
+<div class="briefing-top"><div class="briefing-time">12/19 20:00</div><div class="briefing-tag">夏禾國際行館</div></div>
+<div class="briefing-grid">
+<div class="briefing-item"><h3>集合</h3><p>球員請著黑色練習衣。</p></div>
+<div class="briefing-item"><h3>會議內容</h3><p>教練宣布賽前事項及公佈室友。</p></div>
+</div>
+</div>
+</div>
+</section>
+<section id="schedule"><div class="wrap"><div class="section-head"><div><div class="kicker">GAME SCHEDULE</div><h2>比賽賽程</h2></div><div class="section-desc">12/20（日）｜U10</div></div><div class="schedule-shell"><div class="games"><div class="game"><div class="game-time">10:40</div><div><div class="game-match">中大紅襪 <span class="accent">vs</span> 野球虎</div><div class="game-meta">第一場</div></div><div class="field">嘉大新民校區 B</div></div><div class="game"><div class="game-time">13:20</div><div><div class="game-match">野球虎 <span class="accent">vs</span> 日僑雷公</div><div class="game-meta">第二場</div></div><div class="field">嘉大新民校區 B</div></div></div></div></div></section>
+<section id="stay"><div class="wrap"><div class="section-head"><div><div class="kicker">STAY &amp; VENUE</div><h2>住宿與場地</h2></div></div><div class="stay-grid"><article class="stay"><h3>夏禾國際行館</h3><p>嘉義市西區大華路 50 號</p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%8F%E7%A6%BE%E5%9C%8B%E9%9A%9B%E8%A1%8C%E9%A4%A8%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E5%A4%A7%E8%8F%AF%E8%B7%AF%2050%20%E8%99%9F" rel="noopener" target="_blank">📍 開啟地圖</a></article><article class="stay"><h3>練球地點</h3><p>垂楊國小</p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%98%89%E7%BE%A9%E5%B8%82%E5%9E%82%E6%A5%8A%E5%9C%8B%E5%B0%8F" rel="noopener" target="_blank">📍 開啟地圖</a></article><article class="stay"><h3>比賽地點</h3><p>嘉義大學新民校區 B 場</p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%98%89%E7%BE%A9%E5%A4%A7%E5%AD%B8%E6%96%B0%E6%B0%91%E6%A0%A1%E5%8D%80%20B%20%E5%A0%B4" rel="noopener" target="_blank">📍 開啟地圖</a></article></div></div></section>
 <section id="links"><div class="wrap"><div class="section-head"><div><div class="kicker">QUICK LINKS</div><h2>相關連結</h2></div></div><div class="links-grid"><a class="link-card" href="https://www.facebook.com/jhuluoshancup/?locale=zh_TW" rel="noopener" target="_blank"><strong>📣 諸羅山盃 FB</strong><span>賽事粉絲專頁</span></a><a class="link-card" href="https://drive.google.com/file/d/1HL7E1aid1GSouQHU0OMRw2RCMNGCMmIt/view?usp=drive_link" rel="noopener" target="_blank"><strong>📄 賽程規章</strong><span>查看賽事規章</span></a><a class="link-card" href="https://drive.google.com/file/d/1GN4AlDLMdzuifPKCVSZ7YMWjNr9KDJx0/view?usp=sharing" rel="noopener" target="_blank"><strong>⚾️ 個人裝備表</strong><span>賽前裝備檢查</span></a></div>
 <h3 style="margin:24px 0 12px">2025 諸羅山盃相簿（FB）</h3>
 <div class="links-grid"><a class="link-card" href="https://www.facebook.com/share/p/1BxKn8KnKD/" rel="noopener" target="_blank"><strong>📷 U10 vs 雲林馬光</strong></a><a class="link-card" href="https://www.facebook.com/share/p/1E7xePNJXr/" rel="noopener" target="_blank"><strong>📷 U12 vs 台中北勢 A</strong></a><a class="link-card" href="https://www.facebook.com/share/p/1HfLgajd2i/" rel="noopener" target="_blank"><strong>📷 U12 vs 苗栗烏眉楓樹分校</strong></a><a class="link-card" href="https://www.facebook.com/share/p/1CgChqiGvp/" rel="noopener" target="_blank"><strong>📷 賽後 KANO 園區</strong></a></div></div></section>
-<section id="notes"><div class="wrap"><div class="section-head"><div><div class="kicker">NOTES</div><h2>備註</h2></div></div><div class="notes"><article class="note-card"><h3>注意事項</h3><ul><li>12/19 練球後，請家長將球員送至飯店，由教練統一管理。</li><li>球員及教練晚餐由餐飲組準備。</li><li>飯店場地借用時間：18:00–21:00（晚餐及賽前會議）。</li></ul></article><article class="note-card"><h3>聯繫窗口</h3><ul><li>教練團：謝教練、林教練</li><li>領　隊：定弘爸(總領隊)、睿洋爸(U10)</li><li>訂房組：諭辰爸</li><li>餐飲組：允齊媽、睿洋媽</li></ul></article><article class="note-card"><h3>行政家庭</h3><ul><li>裝備組：星磊爸</li><li>紀錄組：晴天爸</li><li>直播組：招募中 </li><li>攝影組：招募中 </li></ul></article></div></div></section>
+<section id="notes"><div class="wrap"><div class="section-head"><div><div class="kicker">NOTES</div><h2>備註</h2></div></div><div class="notes"><article class="note-card"><h3>注意事項</h3><ul><li>12/19 練球後，請家長將球員送至飯店，由教練統一管理。</li><li>飯店場地借用時間：18:00–21:00（晚餐及賽前會議）。</li></ul></article><article class="note-card"><h3>聯繫窗口</h3><ul><li>教練團：謝教練、林教練</li><li>領　隊：定弘爸(總領隊)、睿洋爸(U10)</li><li>訂房組：諭辰爸</li><li>餐飲組：允齊媽、睿洋媽</li></ul></article><article class="note-card"><h3>行政家庭</h3><ul><li>裝備組：星磊爸</li><li>紀錄組：晴天爸</li><li>直播組：招募中 </li><li>攝影組：招募中 </li></ul></article></div></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div>2026 諸羅山盃｜野球虎 U10</div><div>最後更新：2026-12-08</div></div></footer>
 <script>
