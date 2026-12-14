@@ -336,7 +336,7 @@
     }
     .stay .stay-note li{margin-bottom:4px}
 
-    .notes{grid-template-columns:repeat(3,1fr)}
+    .notes{grid-template-columns:repeat(2,minmax(0,1fr))}
     .note-card{
       background:var(--panel);
       border:1px solid var(--line);
@@ -345,7 +345,7 @@
       min-height:124px;
     }
     .note-card h3{
-      margin:0 0 8px;
+      margin:0 0 10px;
     }
     .stay h3,.note-card h3,.link-card strong,.briefing-item h3{
       font-size:var(--font-card-title);
@@ -358,7 +358,8 @@
       color:var(--muted);
     }
     .note-card ul{padding-left:20px}
-    .note-card li{margin-bottom:4px}
+    .note-card li{margin-bottom:8px}
+    .note-card li:last-child{margin-bottom:0}
 
 
     .briefing{
@@ -390,7 +391,7 @@
       font-weight:1000;
       line-height:1;
       letter-spacing:-.04em;
-      color:var(--accent);
+      color:#b91f35;
     }
     .briefing-tag{
       flex:0 0 auto;
@@ -480,12 +481,14 @@
       .section-head{align-items:start;flex-direction:column}
       .game{grid-template-columns:72px minmax(0,1fr) auto;gap:12px}
       .field{grid-column:auto;justify-self:end}
-      .branch-grid,.stay-grid,.notes,.briefing-grid{grid-template-columns:1fr}
+      .branch-grid,.stay-grid,.briefing-grid{grid-template-columns:1fr}
+      .notes{grid-template-columns:repeat(2,minmax(0,1fr))}
       .links-grid{grid-template-columns:1fr}
       section{scroll-margin-top:112px}
     }
     @media (max-width: 560px){
       .wrap,.nav-inner{width:min(calc(100% - 24px),var(--max))}
+      .notes{grid-template-columns:1fr}
       .nav-inner{min-height:52px;padding:8px 0 6px}
       .brand{font-size:13px}
       .brand-mark{width:24px;height:24px}
@@ -681,9 +684,12 @@ footer{padding:18px 0 24px}
 <a class="link-card" href="https://www.facebook.com/share/p/1CgChqiGvp/" rel="noopener" target="_blank"><span class="album-category">賽後花絮</span><strong>📷 KANO 園區</strong></a>
 </div>
 </div></div></section>
-<section id="notes"><div class="wrap"><div class="section-head"><div><div class="kicker">NOTES</div><h2>備註</h2></div></div><div class="notes"><article class="note-card"><h3>注意事項</h3><ul><li>12/19 練球後，請家長將球員送至飯店，由教練統一管理。</li><li>飯店場地借用時間：18:00–21:00（晚餐及賽前會議）。</li></ul></article><article class="note-card"><h3>聯繫窗口</h3><ul><li>教練團：謝教練、林教練</li><li>領　隊：定弘爸(總領隊)、睿洋爸(U10)</li><li>訂房組：諭辰爸</li><li>餐飲組：允齊媽、睿洋媽</li></ul></article><article class="note-card"><h3>行政家庭</h3><ul><li>裝備組：星磊爸</li><li>紀錄組：晴天爸</li><li>直播組：招募中 </li><li>攝影組：招募中 </li></ul></article></div></div></section>
+<section id="notes"><div class="wrap"><div class="section-head"><div><div class="kicker">NOTES</div><h2>備註</h2></div></div><div class="notes">
+<article class="note-card"><h3>住宿與集合</h3><ul><li>飯店入住時間：下午 3:00 起（Check-in）。</li><li>早餐供應時間：上午 6:00 起。</li><li>12/19 練球後，請家長將球員送至飯店，由教練統一管理。</li><li>飯店場地借用時間：18:00–21:00（晚餐及賽前會議）。</li></ul></article>
+<article class="note-card"><h3>衣物與洗衣</h3><ul><li>飯店沒有洗衣機，對面有自助洗衣店。</li><li>請備足兩天所需的球衣、球褲及球襪。</li><li>如需洗衣，請家長自行安排。</li></ul></article>
+<article class="note-card"><h3>聯繫窗口</h3><ul><li>教練團：謝教練、林教練</li><li>領　隊：定弘爸(總領隊)、睿洋爸(U10)、昀澈爸(U12)</li><li>訂房組：諭辰爸</li><li>餐飲組：允齊媽、睿洋媽</li></ul></article><article class="note-card"><h3>行政家庭</h3><ul><li>裝備組：星磊爸</li><li>紀錄組：晴天爸、容禾爸</li><li>直播組：四寶媽 </li><li>攝影組：招募中 </li></ul></article></div></div></section>
 </main>
-<footer><div class="wrap footer-inner"><div>2026 諸羅山盃｜野球虎 U10</div><div>最後更新：2026-12-08</div></div></footer>
+<footer><div class="wrap footer-inner"><div>2026 諸羅山盃｜野球虎 U10</div><div>最後更新：2026-12-12</div></div></footer>
 <script>
     const gameTime = new Date('2026-12-20T10:40:00+08:00');
 
