@@ -308,6 +308,17 @@
     .disabled{opacity:.58;cursor:not-allowed}
     .disabled:hover{transform:none;border-color:var(--line)}
 
+    .video-frame{
+      aspect-ratio:16/9;
+      overflow:hidden;
+      border:1px solid var(--line);
+      border-radius:24px;
+      background:#102333;
+      box-shadow:var(--shadow);
+    }
+    .video-frame iframe{display:block;width:100%;height:100%;border:0}
+    .video-open{margin:12px 0 0;text-align:right}
+
     .stay{
       background:var(--panel);
       border:1px solid var(--line);
@@ -599,7 +610,7 @@ footer{padding:18px 0 24px}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="nav-inner"><a class="brand" href="#top"><span class="brand-mark">野</span><span>2026 諸羅山盃</span></a><div class="nav-links"><a href="#top">TOP</a><a href="#info">賽事資訊</a><a href="#notice">預計行程</a><a href="#briefing">集合提醒</a><a href="#schedule">比賽賽程</a><a href="#stay">住宿與場地</a><a href="#links">相關連結</a><a href="#notes">備註</a></div></div></nav>
+<nav class="nav"><div class="nav-inner"><a class="brand" href="#top"><span class="brand-mark">野</span><span>2026 諸羅山盃</span></a><div class="nav-links"><a href="#top">TOP</a><a href="#video">影片</a><a href="#info">賽事資訊</a><a href="#notice">預計行程</a><a href="#briefing">集合提醒</a><a href="#schedule">比賽賽程</a><a href="#stay">住宿與場地</a><a href="#links">相關連結</a><a href="#notes">備註</a></div></div></nav>
 <main id="top">
 <header class="hero">
 <div class="wrap hero-grid">
@@ -633,6 +644,7 @@ footer{padding:18px 0 24px}
 </div>
 </div>
 </header>
+<section id="video"><div class="wrap"><div class="section-head"><div><div class="kicker">VIDEO</div><h2>影片</h2></div></div><div class="video-frame"><iframe src="https://drive.google.com/file/d/1VJ1Q9f5_Yr21GmK5zSdlIMaNMluzlnXR/preview" title="影片" loading="lazy" allowfullscreen></iframe></div><p class="video-open"><a class="btn btn-ghost" href="https://drive.google.com/file/d/1VJ1Q9f5_Yr21GmK5zSdlIMaNMluzlnXR/view?usp=drive_link" rel="noopener" target="_blank">無法播放？在 Google 雲端硬碟開啟</a></p></div></section>
 <section id="info">
 <div class="wrap">
 <div class="section-head">
