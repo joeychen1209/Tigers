@@ -319,12 +319,10 @@
       box-shadow:var(--shadow);
     }
     .video-frame iframe{display:block;width:100%;height:100%;border:0}
-    .video-image{display:none;width:100%;height:auto;border-radius:24px}
     .video-open{margin:12px 0 0;text-align:right}
     @media (hover:none) and (pointer:coarse) and (max-width:1024px){
-      .video-frame{display:none}
-      .video-image{display:block}
-      .video-open{margin:0 0 12px;text-align:left}
+      .video-frame{min-height:200px}
+      .video-open{text-align:left}
       .video-open .btn{width:100%}
     }
 
@@ -653,7 +651,7 @@ footer{padding:18px 0 24px}
 </div>
 </div>
 </header>
-<section id="video"><div class="wrap"><div class="section-head"><div><div class="kicker">VIDEO</div><h2>影片</h2></div></div><div class="video-frame"><iframe src="https://www.youtube.com/embed/lf_KBI8Rr6c" title="影片" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-open"><a class="btn btn-ghost" href="https://www.youtube.com/watch?v=lf_KBI8Rr6c" rel="noopener" target="_blank">在 YouTube 開啟影片</a></p><img class="video-image" src="https://i.ytimg.com/vi/lf_KBI8Rr6c/maxresdefault.jpg" alt="YouTube 影片預覽" width="1200" height="675" loading="lazy"/></div></section>
+<section id="video"><div class="wrap"><div class="section-head"><div><div class="kicker">VIDEO</div><h2>影片</h2></div></div><div class="video-frame"><iframe src="https://www.youtube.com/embed/lf_KBI8Rr6c?playsinline=1" title="影片" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-open"><a class="btn btn-ghost" href="https://www.youtube.com/watch?v=lf_KBI8Rr6c" rel="noopener" target="_blank">在 YouTube 開啟影片</a></p></div></section>
 <section id="info">
 <div class="wrap">
 <div class="section-head">
